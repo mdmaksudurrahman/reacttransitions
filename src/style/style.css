@@ -1,0 +1,73 @@
+/*=======================================
+            TRANSITIONS BASIC 
+========================================*/
+
+.square {
+    background: red;
+    height: 100px;
+    opacity: 1;
+    transition: all 1s ease;
+}
+
+.square.square-entering {
+    opacity: 1;
+    transform: translateX(0%);
+}
+
+.square.square-entered {
+    background: blue;
+}
+
+.square.square-exiting {
+    background: green;
+}
+
+.square.square-exited {
+    opacity: 0;
+    transform: translateX(-100%);
+}
+
+/*=======================================
+                CSSTRANSITIONS
+========================================*/
+
+.cssSquare {
+    background: red;
+    height: 100px;
+    transition: all 3s ease-in;
+}
+
+.cssSquare-enter.cssSquare-enter-active,
+.cssSquare-enter-done {
+    background: blue;
+}
+
+.cssSquare-exit.cssSquare-exit-active,
+.cssSquare-exit-done {
+    background: green;
+}
+
+
+/*=======================================
+                TRANSITIONS GROUP 
+========================================*/
+
+.tgroup .item {
+    background: #6f42c1;
+    padding: 10px;
+    color: white;
+    margin-bottom: 5px;
+}
+
+.tgroup .item.item-enter-active,
+.tgroup .item.item-enter-done {
+    background: orange;
+    transform: translateX(0%);
+    opacity: 1;
+}
+
+.tgroup .item.item-exit-active,
+.tgroup .item.item-exit-done {
+    background: yellow;
+    transform: translateX(-100%);
+}
